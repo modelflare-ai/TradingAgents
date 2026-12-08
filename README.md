@@ -1,5 +1,5 @@
 <!-- MF-START -->
-<p align="center"><a href="http://modelflare.dev/sign-up?utm_source=github&utm_campaign=mf_TradingAgents"><img src="https://github.com/tbphp/gpt-load/raw/main/screenshot/modelflare-banner-en.png" alt="Modelflare"></a></p>
+<p align="center"><a href="http://modelflare.dev/sign-up?utm_source=github&utm_campaign=mf_TradingAgents"><img src="https://github.com/modelflare-ai/.github/raw/main/profile/modelflare-banner-en.png" alt="Modelflare"></a></p>
 
 # TradingAgents · Modelflare Edition
 
